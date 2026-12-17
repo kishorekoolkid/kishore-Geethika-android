@@ -1,0 +1,6 @@
+{
+  "name": "EverAfter",
+  "description": "A wedding celebration Android app with couple story, live countdown, weekend schedule, venue travel guide, photo gallery, registry, and interactive RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">EverAfter</string>
+    <string name="nav_home">Story</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_venue">Venue</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_rsvp">RSVP</string>
+    <string name="action_customize">Customize wedding details</string>
+    <string name="action_share_invite">Share Invite</string>
+    <string name="action_add_to_calendar">Save Date</string>
+    <string name="action_rsvp_now">RSVP Now</string>
+    <string name="action_open_maps">Open in Maps</string>
+    <string name="action_copy_address">Copy Address</string>
+    <string name="label_days">DAYS</string>
+    <string name="label_hours">HRS</string>
+    <string name="label_minutes">MIN</string>
+    <string name="label_seconds">SEC</string>
+</resources>
